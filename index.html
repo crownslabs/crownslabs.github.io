@@ -4,31 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Crown Slabs</title>
+<meta name="description" content="Cartas gradeadas de Pokémon, Yu-Gi-Oh!, Anime y Sports. Slabs PSA, CGC y BCCG en stock. Envíos a todo el país.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Josefin+Sans:wght@400;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE hushed and elegant: a small jeweller's vitrine for graded cards
-   IDEA the brand's own mark: a black slab outline crowned in gold; each slab lit like a piece in a showcase
-   PICTURE the real slabs, three fanned under a warm spotlight on a black band, then a gallery of every lot
-   COLOUR brand black, white gallery ground, one gold (#b08d3e) for crown, grades and actions
-   TYPE Cormorant Garamond titles and prices, Josefin Sans for the wordmark, Manrope for text
-   LAYOUT laptop: title and actions left, fan right on the black band; phone: title, fan, actions */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0d);--ink:light-dark(#141414,#f1ede4);--mute:light-dark(#62605b,#aaa59b);--blk:#111110;--gold:light-dark(#9c7a2e,#c9a656);--goldb:#c4a052;--card:light-dark(#f5f3ef,#181816);--line:light-dark(#e4e0d8,#2a2925);--on:#f3efe6}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE hushed and elegant, the same voice as the Instagram highlights
+   IDEA a white satin vitrine with a fine gold frame: the brand's story covers, made into a shop
+   PICTURE the real slabs, fanned in the hero, then a gallery of every lot
+   COLOUR satin white ground, near-black ink, one gold family (#b8913f) for titles, lines and actions
+   TYPE Josefin Sans for titles and wordmark (the logo's lettering), Manrope for text and prices
+   LAYOUT laptop: title left, fan right inside a framed hero; phone: title, fan, actions */
+:root{color-scheme:light;--bg:#ffffff;--satin:#f6f3ed;--ink:#1b1a17;--mute:#5f5b53;--gold:#b8913f;--goldd:#8f6a26;--goldl:rgba(184,145,63,.5);--card:#fbfaf7;--line:#e7e1d4}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
-h2{font-size:clamp(32px,4vw,46px)}
+h1,h2,h3{font-family:"Josefin Sans",system-ui,sans-serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
 a{color:inherit}
 img{max-width:100%;display:block}
-.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(44px,6vw,84px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:1px solid currentColor;background:none;color:inherit;font:600 15px Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,filter .2s}
-.btn:focus-visible,input:focus-visible,select:focus-visible,.chip:focus-visible,.shot:focus-visible{outline:2px solid var(--goldb);outline-offset:3px}
-.btn.gold{background:var(--goldb);border-color:var(--goldb);color:#15120a}
-.btn.gold:hover{filter:brightness(1.08)}
+.gt{background:linear-gradient(180deg,#d8b46a 0%,#b38a3c 55%,#8f6a26 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ttl{display:flex;align-items:center;gap:22px;justify-content:center;text-align:center;margin-bottom:clamp(24px,3vw,40px)}
+.ttl::before,.ttl::after{content:"";flex:1;max-width:160px;height:1px;background:var(--goldl)}
+.ttl h2{font-size:clamp(28px,3.6vw,44px);text-transform:uppercase;letter-spacing:.04em}
+.sub{text-align:center;color:var(--mute);max-width:38em;margin:-18px auto clamp(24px,3vw,40px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 24px;border-radius:999px;border:1.5px solid var(--gold);background:none;color:var(--goldd);font:700 15px Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,filter .2s}
+.btn:hover{background:#b8913f14}
+.btn.gold{background:linear-gradient(180deg,#d8b46a,#b38a3c);border-color:transparent;color:#fff;box-shadow:0 8px 18px rgba(160,122,50,.25)}
+.btn.gold:hover{filter:brightness(1.06)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,.chip:focus-visible,.shot:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .vh{position:absolute;left:-9999px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -39,32 +44,33 @@ img{max-width:100%;display:block}
   <symbol id="mark" viewBox="150 120 300 250">
     <path d="M218 262V142q0-12 12-12h140q12 0 12 12v120" fill="none" stroke="currentColor" stroke-width="7"/>
     <path d="M234 262V150h132v112" fill="none" stroke="currentColor" stroke-width="5"/>
-    <rect x="252" y="164" width="96" height="9" fill="#c4a052"/>
-    <path d="M168 222l66 132h132l66-132-82 78-50-88-50 88z" fill="none" stroke="#c4a052" stroke-width="7" stroke-linejoin="miter"/>
-    <path d="M234 354l32-52 34 26 34-26 32 52" fill="none" stroke="#c4a052" stroke-width="7"/>
+    <rect x="252" y="164" width="96" height="9" fill="#b8913f"/>
+    <path d="M168 222l66 132h132l66-132-82 78-50-88-50 88z" fill="none" stroke="#b8913f" stroke-width="7"/>
+    <path d="M234 354l32-52 34 26 34-26 32 52" fill="none" stroke="#b8913f" stroke-width="7"/>
   </symbol>
 </svg>
 
 <style>
-nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--blk) 94%,transparent);color:var(--on);backdrop-filter:blur(8px);border-bottom:1px solid #ffffff14}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--goldl)}
 nav .in{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-.logo svg{width:44px;height:38px;color:var(--on)}
-.logo span{font:400 17px "Josefin Sans",sans-serif;letter-spacing:.32em;padding-top:3px}
-nav ul{display:flex;gap:24px;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
-nav ul a{text-decoration:none;font-size:15px;opacity:.82}
-nav ul a:hover{opacity:1}
-.cartbtn{min-height:42px;padding:0 16px;border-color:var(--goldb);color:var(--on)}
-.cartbtn b{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:11px;background:var(--goldb);color:#15120a;font-size:12px}
-@media(max-width:760px){nav ul{display:none}.cartbtn{margin-left:auto}.logo span{font-size:14px;letter-spacing:.24em}}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo svg{width:46px;height:38px}
+.logo span{font:600 16px "Josefin Sans",sans-serif;letter-spacing:.34em;padding-top:3px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-size:15px;color:var(--mute)}
+nav ul a:hover{color:var(--goldd)}
+.cartbtn{min-height:42px;padding:0 16px}
+.cartbtn b{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:11px;background:var(--gold);color:#fff;font-size:12px}
+@media(max-width:860px){nav ul{display:none}.cartbtn{margin-left:auto}.logo span{font-size:13px;letter-spacing:.24em}}
 </style>
 <nav>
   <div class="in">
     <a class="logo" href="#top" aria-label="Crown Slabs"><svg><use href="#mark"/></svg><span>CROWN SLABS</span></a>
     <ul>
       <li><a href="#stock">Stock</a></li>
+      <li><a href="#mayorista">Mayorista</a></li>
       <li><a href="#comprar">Cómo comprar</a></li>
-      <li><a href="#slabs">Sobre las slabs</a></li>
+      <li><a href="#grading">Grading</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
     <button class="btn cartbtn" id="openCart" type="button">Tu pedido <b id="cartCount">0</b></button>
@@ -72,30 +78,36 @@ nav ul a:hover{opacity:1}
 </nav>
 
 <style>
-.hero{background:radial-gradient(70% 80% at 72% 45%,#2b2620 0%,var(--blk) 70%);color:var(--on)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(46px,6.2vw,82px);line-height:1}
-.hero p{font-size:17px;max-width:30em;color:#cfcac0;margin:20px 0 28px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(60% 70% at 25% 30%,#fff 0%,rgba(255,255,255,0) 70%),radial-gradient(60% 70% at 80% 75%,#fff 0%,rgba(255,255,255,0) 70%),linear-gradient(160deg,#f7f5f0,#ede8de)}
+.rib{position:absolute;width:520px;height:40px;transform:rotate(-45deg);background:linear-gradient(180deg,#e9d29a,#c49a4a 50%,#a07a32);box-shadow:0 8px 24px rgba(160,122,50,.25);pointer-events:none}
+.rib.a{left:-200px;top:70px}.rib.b{right:-200px;bottom:70px}
+.frame{position:absolute;inset:clamp(12px,2vw,26px);border:1px solid var(--goldl);border-radius:14px;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(12px,3vw,40px)}
+.hero h1{font-size:clamp(40px,5.4vw,72px);text-transform:uppercase;letter-spacing:.02em;line-height:1.02}
+.hero h1>.gt{display:block}
+.hero h1 .l2{display:flex;align-items:center;gap:18px}
+.hero h1 .l2 .gt{white-space:nowrap}
+.hero h1 .l2::after{content:"";flex:1;height:2px;background:var(--goldl);max-width:140px}
+.hero p{font-size:17px;max-width:30em;color:var(--mute);margin:22px 0 28px}
 .acts{display:flex;gap:12px;flex-wrap:wrap}
-.hero .btn:not(.gold){border-color:#f3efe666}
-.hero .btn:not(.gold):hover{background:#ffffff12}
-.facts{display:flex;gap:30px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid #ffffff1f;font-size:14px;color:#bdb8ad}
-.facts strong{display:block;font:600 27px "Cormorant Garamond",serif;color:var(--on);white-space:nowrap}
+.facts{display:flex;gap:30px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid var(--goldl);font-size:14px;color:var(--mute)}
+.facts strong{display:block;font:700 22px "Josefin Sans",sans-serif;letter-spacing:.04em;color:var(--ink);white-space:nowrap}
 .fan{position:relative;height:clamp(340px,40vw,520px)}
-.fan img{position:absolute;top:50%;left:50%;width:min(40%,250px);filter:drop-shadow(0 26px 30px #000a);transition:transform .5s}
+.fan img{position:absolute;top:50%;left:50%;width:min(40%,250px);border-radius:10px;filter:drop-shadow(0 22px 26px rgba(60,45,15,.28));transition:transform .5s}
 .fan img:nth-child(1){transform:translate(-120%,-47%) rotate(-10deg)}
 .fan img:nth-child(2){transform:translate(-50%,-53%);z-index:2}
 .fan img:nth-child(3){transform:translate(20%,-47%) rotate(10deg)}
 .fan:hover img:nth-child(1){transform:translate(-130%,-47%) rotate(-13deg)}
 .fan:hover img:nth-child(3){transform:translate(30%,-47%) rotate(13deg)}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .txt{display:contents}.hero h1{order:1}.fan{order:2;height:320px}.hero .rest{order:3}.fan img{width:140px}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .txt{display:contents}.hero h1{order:1}.fan{order:2;height:320px}.hero .rest{order:3}.fan img{width:140px}.rib{width:360px;height:30px}}
 </style>
 <header class="hero band" id="top">
+  <div class="rib a"></div><div class="rib b"></div><div class="frame"></div>
   <div class="wrap">
     <div class="txt">
-      <h1>Cartas gradeadas, elegidas una por una</h1>
+      <h1><span class="gt">Cartas gradeadas</span><span class="l2"><span class="gt">de colección</span></span></h1>
       <div class="rest">
-        <p>Slabs de Pokémon, básquet y fútbol americano, certificadas por CGC, PSA y BCCG. Todo lo que ves está en stock y fotografiado por nosotros.</p>
+        <p>Slabs de Pokémon, Yu-Gi-Oh!, Anime y Sports, certificadas por PSA, CGC y BCCG. Todo lo que ves está en stock y fotografiado por nosotros.</p>
         <div class="acts">
           <a class="btn gold" href="#stock">Ver el stock</a>
           <a class="btn waLink" href="#" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
@@ -108,38 +120,36 @@ nav ul a:hover{opacity:1}
 </header>
 
 <style>
-.head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
-.head p{margin:8px 0 0;color:var(--mute)}
 .tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:14px 0;border-block:1px solid var(--line);margin-bottom:28px}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
-.chip{min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);font:500 15px Manrope,sans-serif;cursor:pointer;white-space:nowrap}
+.chip{min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font:500 15px Manrope,sans-serif;cursor:pointer;white-space:nowrap}
 .chip small{color:var(--mute);margin-left:4px}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .chip[aria-pressed=true] small{color:inherit;opacity:.7}
 .tools .sp{flex:1}
-.tools input,.tools select{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:16px Manrope,sans-serif;padding:0 12px}
+.tools input,.tools select{min-height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:16px Manrope,sans-serif;padding:0 12px}
 .tools input{width:min(220px,100%)}
+.count{text-align:center;color:var(--mute);margin:-18px 0 22px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:clamp(16px,2vw,28px)}
-.lot{display:flex;flex-direction:column;background:var(--card);border-radius:14px;padding:20px 18px 18px}
+.lot{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px 18px;transition:border-color .2s}
+.lot:hover{border-color:var(--goldl)}
 .shot{display:grid;place-items:center;padding:4px 0 18px;background:none;border:0;cursor:zoom-in;border-radius:8px}
-.shot img{width:min(180px,82%);height:auto;aspect-ratio:3/5;object-fit:contain;filter:drop-shadow(0 14px 16px #0000003a);transition:transform .3s}
+.shot img{width:min(180px,82%);height:auto;aspect-ratio:3/5;object-fit:contain;filter:drop-shadow(0 14px 16px rgba(60,45,15,.22));transition:transform .3s}
 .lot:hover .shot img{transform:translateY(-4px)}
 .meta{font-size:13px;color:var(--mute)}
-.lot h3{font-size:24px;margin:4px 0 2px}
+.lot h3{font-size:22px;margin:6px 0 2px}
 .lot .set{font-size:14px;color:var(--mute);margin:0}
-.grade{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--gold)}
+.grade{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--goldd)}
 .lot .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:16px;flex-wrap:wrap}
-.price{font:600 24px "Cormorant Garamond",serif;white-space:nowrap}
-.price.ask{font:500 14px Manrope,sans-serif;color:var(--mute)}
+.price{font:800 20px Manrope,sans-serif;white-space:nowrap}
 .lot .btn{min-height:44px;padding:0 18px}
-.btn.in{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.in{background:var(--ink);color:#fff;border-color:var(--ink)}
 .empty{padding:40px 0;color:var(--mute);text-align:center}
 </style>
 <section class="band" id="stock">
   <div class="wrap">
-    <div class="head">
-      <div><h2>Stock disponible</h2><p id="count"></p></div>
-    </div>
+    <div class="ttl"><h2 class="gt">Stock disponible</h2></div>
+    <p class="count" id="count"></p>
     <div class="tools">
       <div class="chips" id="cats"></div>
       <span class="sp"></span>
@@ -148,85 +158,163 @@ nav ul a:hover{opacity:1}
       <label class="vh" for="grader">Empresa</label>
       <select id="grader"><option value="">Todas las empresas</option></select>
       <label class="vh" for="sort">Orden</label>
-      <select id="sort"><option value="feat">Destacadas</option><option value="lo">Menor precio</option><option value="hi">Mayor precio</option><option value="grade">Mejor nota</option><option value="new">Año: más nuevas</option><option value="old">Año: más antiguas</option></select>
+      <select id="sort"><option value="feat">Destacadas</option><option value="grade">Mejor nota</option><option value="new">Año: más nuevas</option><option value="old">Año: más antiguas</option></select>
     </div>
     <div class="grid" id="grid"></div>
   </div>
 </section>
 
 <style>
-.how{background:var(--card)}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:30px}
-.step svg{width:44px;height:44px;color:var(--gold);margin-bottom:12px}
-.step h3{font-size:26px;margin-bottom:8px}
-.step p{margin:0;color:var(--mute)}
-.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:36px}
-.opts div{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--bg)}
-.opts strong{display:block;font:600 22px "Cormorant Garamond",serif;margin-bottom:4px}
-.opts span{color:var(--mute);font-size:15px}
-@media(max-width:760px){.steps,.opts{grid-template-columns:1fr}}
+.may{background:var(--satin)}
+.lots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);max-width:860px;margin-inline:auto}
+.lotc{background:#fff;border:1px solid var(--goldl);border-radius:16px;padding:clamp(22px,3vw,34px);text-align:center}
+.lotc span{display:block;font:600 15px "Josefin Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.lotc strong{display:block;font:800 clamp(36px,4.6vw,52px)/1.1 Manrope,sans-serif;margin:10px 0 4px;white-space:nowrap}
+.lotc em{font-style:normal;font-weight:700;color:var(--goldd)}
+.mayfoot{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;margin-top:30px}
+.mayfoot p{margin:0;color:var(--mute)}
+@media(max-width:560px){.lots{grid-template-columns:1fr}}
 </style>
-<section class="band how" id="comprar">
+<section class="band may" id="mayorista">
   <div class="wrap">
-    <h2>Cómo comprar</h2>
+    <div class="ttl"><h2 class="gt">Precios por cantidad</h2></div>
+    <p class="sub">Armá tu propio lote con las cartas disponibles y accedé a precios especiales. Ideal para revendedores, tiendas de coleccionables y feriantes.</p>
+    <div class="lots">
+      <div class="lotc"><span>Lote de 5 cartas</span><strong>$ 150.000</strong><em>$ 30.000 c/u</em></div>
+      <div class="lotc"><span>Lote de 10 cartas</span><strong>$ 285.000</strong><em>$ 28.500 c/u</em></div>
+    </div>
+    <div class="mayfoot">
+      <p>Precio minorista de referencia: $ 35.000 c/u. En cartas seleccionadas. El precio por lote se aplica solo en tu pedido.</p>
+      <a class="btn gold" id="waMay" href="#" target="_blank" rel="noopener">Consultar por compra mayorista</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.6vw,36px);text-align:center}
+.step .ic{width:96px;height:96px;margin:0 auto 16px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;background:#fff}
+.step svg{width:50px;height:50px;color:var(--gold)}
+.step h3{font-size:22px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.step p{margin:0;color:var(--mute);font-size:15px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+.opts div{border:1px solid var(--goldl);border-radius:14px;padding:22px;background:var(--card)}
+.opts strong{display:block;font:600 19px "Josefin Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.opts span{color:var(--mute);font-size:15px}
+.opts b{color:var(--ink)}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.opts{grid-template-columns:1fr}}
+</style>
+<section class="band" id="comprar">
+  <div class="wrap">
+    <div class="ttl"><h2 class="gt">Cómo comprar</h2></div>
     <div class="steps">
-      <div class="step"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="11" y="4" width="22" height="36" rx="3"/><rect x="14" y="8" width="16" height="7" rx="1"/><rect x="14" y="18" width="16" height="18" rx="1"/></svg><h3>Elegí tus slabs</h3><p>Agregalas a tu pedido. Cada slab es única: tocá la foto para verla en grande con su número de certificado.</p></div>
-      <div class="step"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 36l2.5-7A15 15 0 1 1 16 34z"/><path d="M17 17c1 4 5 9 10 10l2-3-3-2-2 1c-2-1-3-2-4-4l1-2-2-3z"/></svg><h3>Confirmá por WhatsApp</h3><p>El pedido se arma solo y lo mandás con un toque. Te confirmamos precio, disponibilidad y te mandamos más fotos si querés.</p></div>
-      <div class="step"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="11" width="34" height="23" rx="3"/><path d="M5 18h34M11 28h8"/></svg><h3>Pagá y recibí</h3><p>Pagás por Mercado Pago o transferencia y coordinamos la entrega o el envío.</p></div>
+      <div class="step"><div class="ic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="16" y="6" width="32" height="52" rx="4"/><rect x="21" y="12" width="22" height="9" rx="1"/><rect x="21" y="25" width="22" height="27" rx="1"/></svg></div><h3>Elegí</h3><p>Agregá tus slabs al pedido. Tocá la foto para verla en grande con su certificado.</p></div>
+      <div class="step"><div class="ic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M10 14h44a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H26l-12 10v-10h-4a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4z"/><path d="M22 30l7 7 14-14"/></svg></div><h3>Confirmá</h3><p>El pedido se arma solo y lo mandás por WhatsApp. Te confirmamos disponibilidad y mandamos más fotos.</p></div>
+      <div class="step"><div class="ic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="14" width="52" height="36" rx="5"/><path d="M6 24h52M14 40h14M42 40h8"/></svg></div><h3>Pagá</h3><p>Por Mercado Pago o transferencia. Te pasamos los datos al confirmar.</p></div>
+      <div class="step"><div class="ic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M32 6 56 18v28L32 58 8 46V18z"/><path d="M8 18l24 12 24-12M32 30v28"/><path d="M20 12l24 12v9l-5 3v-9L15 15"/></svg></div><h3>Recibí</h3><p>Retirala en mano o te la enviamos protegida a todo el país.</p></div>
     </div>
     <div class="opts">
       <div><strong>Entrega en mano</strong><span>A coordinar en Belgrano, CABA.</span></div>
-      <div><strong>Envío a todo el país</strong><span>Por Correo Argentino, con el costo a cargo del comprador.</span></div>
+      <div><strong>Envíos a todo el país</strong><span>Por Correo Argentino. Tarifa de referencia AMBA: <b>$ 6.000</b>. Resto del país: consultá la cotización según destino. Tarifas sujetas a actualización.</span></div>
     </div>
   </div>
 </section>
 
 <style>
-.about .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,64px)}
-.about p{color:var(--mute);margin:16px 0 0}
-.graders div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
-.graders b{font:700 22px "Cormorant Garamond",serif;color:var(--gold)}
-.graders span{color:var(--mute)}
-details{border-bottom:1px solid var(--line);padding:14px 0}
-summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.guide{background:var(--satin)}
+.gcols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.gbox{background:#fff;border:1px solid var(--goldl);border-radius:16px;padding:clamp(20px,2.6vw,32px)}
+.gbox h3{font-size:20px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:16px}
+.gbox p{color:var(--mute);margin:0}
+.eval{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.eval div{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-weight:600}
+.eval svg{width:30px;height:30px;color:var(--gold);flex:none}
+.notes{width:100%;border-collapse:collapse}
+.notes td{padding:12px 0;border-bottom:1px solid var(--line);vertical-align:middle}
+.notes tr:last-child td{border-bottom:0}
+.notes td:first-child{width:4.2em;font:800 28px Manrope,sans-serif;color:var(--gold);white-space:nowrap}
+.notes b{display:block;font:600 15px "Josefin Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.notes span{color:var(--mute);font-size:15px}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:clamp(20px,3vw,40px)}
+.why div{background:#fff;border:1px solid var(--goldl);border-radius:16px;padding:22px;text-align:center}
+.why svg{width:56px;height:56px;color:var(--gold);margin:0 auto 12px;display:block}
+.why h3{font-size:18px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.why p{margin:0;color:var(--mute);font-size:15px}
+.graders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.graders div{border:1px solid var(--line);border-radius:12px;padding:14px}
+.graders b{display:block;font:700 20px "Josefin Sans",sans-serif;letter-spacing:.08em;color:var(--goldd)}
+.graders span{color:var(--mute);font-size:14px}
+.faq{max-width:860px;margin:clamp(24px,3vw,40px) auto 0}
+details{border-bottom:1px solid var(--goldl);padding:16px 0}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--gold);font-size:20px;line-height:1}
+summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}
 details[open] summary::after{content:"–"}
-details p{margin:10px 0 0!important}
-@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
+details p{margin:10px 0 0;color:var(--mute)}
+@media(max-width:900px){.gcols{grid-template-columns:1fr}.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.why,.eval,.graders{grid-template-columns:1fr}}
 </style>
-<section class="band about" id="slabs">
+<section class="band guide" id="grading">
   <div class="wrap">
-    <div>
-      <h2>Sobre las slabs</h2>
-      <p>Una slab es una carta evaluada por una empresa independiente y sellada en una cápsula rígida. La etiqueta indica la nota y un número de certificado único que podés verificar en la web de cada empresa.</p>
-    </div>
-    <div>
-      <div class="graders">
-        <div><b>CGC</b><span>Certified Guaranty Company. Escala del 1 al 10 con medios puntos, muy usada en Pokémon japonés y chino.</span></div>
-        <div><b>PSA</b><span>La empresa más reconocida del mercado, sobre todo en cartas deportivas. Escala del 1 al 10; un PSA 10 es Gem Mint.</span></div>
-        <div><b>BCCG</b><span>El servicio de grading accesible de Beckett. Su nota 10 significa "Mint or Better".</span></div>
+    <div class="ttl"><h2 class="gt">Guía de grading</h2></div>
+    <p class="sub">Una carta gradeada fue evaluada por una empresa especializada y encapsulada para su protección y conservación. La nota certifica su estado: por eso una carta gradeada vale más.</p>
+    <div class="gcols">
+      <div class="gbox">
+        <h3 class="gt">¿Qué se evalúa?</h3>
+        <p>La empresa revisa la carta en detalle y le asigna una nota del 1 al 10.</p>
+        <div class="eval">
+          <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="3" width="18" height="26" rx="2"/><rect x="11" y="7" width="10" height="18" rx="1" stroke-dasharray="2 2"/></svg>Centrado</div>
+          <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="3" width="18" height="26" rx="2"/><circle cx="7" cy="3" r="2.5" fill="currentColor"/><circle cx="25" cy="29" r="2.5" fill="currentColor"/></svg>Esquinas</div>
+          <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="3" width="18" height="26" rx="2"/><path d="M25 9v14" stroke-width="3.5"/></svg>Bordes</div>
+          <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="3" width="18" height="26" rx="2"/><path d="M12 12l8 8M20 12l-3 3"/></svg>Superficie</div>
+        </div>
       </div>
-      <details><summary>¿Cómo son los envíos?</summary><p>Enviamos por Correo Argentino a todo el país, con el costo a cargo del comprador. La slab viaja protegida. También podés retirarla en mano en Belgrano, CABA.</p></details>
+      <div class="gbox">
+        <h3 class="gt">¿Qué significa la nota?</h3>
+        <table class="notes">
+          <tr><td>10</td><td><b>Gem Mint</b><span>Prácticamente perfecta.</span></td></tr>
+          <tr><td>9</td><td><b>Mint</b><span>Excelente estado, con un detalle mínimo.</span></td></tr>
+          <tr><td>8</td><td><b>NM-Mint</b><span>Muy buen estado, con leves imperfecciones.</span></td></tr>
+          <tr><td>1–7</td><td><span>Distintos grados de conservación. La escala y la denominación pueden variar según la empresa.</span></td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="why">
+      <div><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="27" cy="27" r="17"/><path d="M39.5 39.5 56 56M19 27l6 6 11-12"/></svg><h3>Autenticidad</h3><p>Una empresa especializada verifica que la carta sea original.</p></div>
+      <div><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="25" r="15"/><path d="M24 37l-6 20 14-7 14 7-6-20"/><path d="M32 17l2.6 5.3 5.8.8-4.2 4.1 1 5.8L32 30.3 26.8 33l1-5.8-4.2-4.1 5.8-.8z"/></svg><h3>Estado certificado</h3><p>La nota te dice exactamente qué estás comprando.</p></div>
+      <div><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6l22 8v16c0 14-10 24-22 28C20 54 10 44 10 30V14z"/><rect x="24" y="18" width="16" height="24" rx="2"/></svg><h3>Protección</h3><p>La cápsula sellada la conserva tal cual.</p></div>
+      <div><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 54h48M10 46l14-14 10 8 20-22M44 18h10v10"/></svg><h3>Valor y reventa</h3><p>Es más fácil de valorar, revender o intercambiar.</p></div>
+    </div>
+    <div class="gbox" style="margin-top:clamp(20px,3vw,40px)">
+      <h3 class="gt">¿Quiénes gradean?</h3>
+      <p>Cada etiqueta tiene un número de certificado único que podés verificar en la web de la empresa.</p>
+      <div class="graders">
+        <div><b>PSA</b><span>La más reconocida del mercado, sobre todo en cartas deportivas. Un PSA 10 es Gem Mint.</span></div>
+        <div><b>CGC</b><span>Escala del 1 al 10 con medios puntos, muy usada en Pokémon japonés y chino.</span></div>
+        <div><b>BCCG</b><span>El servicio de grading accesible de Beckett. Su 10 significa "Mint or Better".</span></div>
+      </div>
+    </div>
+    <div class="faq">
       <details><summary>¿Puedo ver más fotos antes de comprar?</summary><p>Claro. Pedinos fotos o video del frente, el dorso y la etiqueta por WhatsApp.</p></details>
       <details><summary>¿Cómo pago?</summary><p>Por Mercado Pago o transferencia. Te pasamos los datos cuando confirmamos el pedido.</p></details>
+      <details><summary>¿Cómo son los envíos?</summary><p>Por Correo Argentino a todo el país, con la slab bien protegida. Tarifa de referencia AMBA $ 6.000; para el resto del país te pasamos la cotización según destino. También podés retirarla en mano en Belgrano, CABA.</p></details>
+      <details><summary>¿Cómo funciona el precio por lote?</summary><p>Si llevás 5 cartas pagás $ 30.000 c/u, y si llevás 10, $ 28.500 c/u. El descuento se calcula solo en tu pedido y te lo confirmamos por WhatsApp.</p></details>
     </div>
   </div>
 </section>
 
 <style>
-footer{background:var(--blk);color:var(--on)}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+footer{position:relative;overflow:hidden;background:linear-gradient(160deg,#f7f5f0,#ede8de);border-top:1px solid var(--goldl)}
+footer .wrap{position:relative;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
 .flogo{display:flex;align-items:center;gap:18px}
-.flogo svg{width:84px;height:70px;color:var(--on);flex:none}
-footer h2{font-size:clamp(30px,3.6vw,42px)}
-footer p{color:#bdb8ad;margin:8px 0 0}
-footer .btn:not(.gold){border-color:#f3efe666}
-.fine{border-top:1px solid #ffffff1a;margin-top:36px;padding-top:18px;font-size:13px;color:#a29d92}
+.flogo svg{width:84px;height:70px;color:var(--ink);flex:none}
+footer h2{font-size:clamp(24px,3vw,34px);text-transform:uppercase;letter-spacing:.03em}
+footer p{color:var(--mute);margin:8px 0 0}
+.fine{position:relative;border-top:1px solid var(--goldl);margin-top:36px;padding-top:18px;font-size:13px;color:var(--mute);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </style>
 <footer class="band" id="contacto">
   <div class="wrap">
-    <div class="flogo"><svg aria-hidden="true"><use href="#mark"/></svg><div><h2>¿Buscás una carta en particular?</h2><p>Contanos cuál querés y te avisamos si la conseguimos.</p></div></div>
+    <div class="flogo"><svg aria-hidden="true"><use href="#mark"/></svg><div><h2 class="gt">¿Buscás una carta en particular?</h2><p>Contanos cuál querés y te avisamos si la conseguimos.</p></div></div>
     <div class="acts">
       <a class="btn gold waLink" href="#" target="_blank" rel="noopener">WhatsApp</a>
       <a class="btn" href="https://www.instagram.com/crown.slabs/" target="_blank" rel="noopener">Instagram</a>
@@ -236,32 +324,36 @@ footer .btn:not(.gold){border-color:#f3efe666}
 </footer>
 
 <style>
-.scrim{position:fixed;inset:0;background:#000a;z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
-.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--bg);color:var(--ink);z-index:41;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column;box-shadow:-20px 0 40px #0004}
+.scrim{position:fixed;inset:0;background:rgba(20,18,14,.55);z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:#fff;color:var(--ink);z-index:41;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column;box-shadow:-20px 0 40px rgba(0,0,0,.15)}
 .c-open .scrim,.v-open .scrim{opacity:1;pointer-events:auto}
 .c-open .drawer{transform:none}
-.drawer header{display:flex;justify-content:space-between;align-items:center;padding:20px;border-bottom:1px solid var(--line)}
-.drawer h2{font-size:32px}
-.x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer;flex:none}
+.drawer header{display:flex;justify-content:space-between;align-items:center;padding:20px;border-bottom:1px solid var(--goldl)}
+.drawer h2{font-size:26px;text-transform:uppercase;letter-spacing:.04em}
+.x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:22px;cursor:pointer;flex:none}
 .items{flex:1;overflow:auto;padding:8px 20px}
 .it{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
 .it img{width:52px}
 .it b{display:block;font-size:15px}
 .it small{color:var(--mute);font-size:13px}
 .it .rm{border:0;background:none;color:var(--mute);text-decoration:underline;cursor:pointer;font:13px Manrope,sans-serif;padding:6px 0}
-.it .p{font:600 19px "Cormorant Garamond",serif;white-space:nowrap;text-align:right}
-.sum{padding:20px;border-top:1px solid var(--line);display:grid;gap:10px}
-.tot{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;gap:12px}
-.tot strong{font:600 28px "Cormorant Garamond",serif;white-space:nowrap}
+.it .p{font:700 16px Manrope,sans-serif;white-space:nowrap;text-align:right}
+.nudge{margin:0 20px;padding:12px 14px;border-radius:12px;background:#b8913f14;border:1px solid var(--goldl);color:var(--goldd);font-size:14px;font-weight:600}
+.nudge:empty{display:none}
+.sum{padding:16px 20px 20px;border-top:1px solid var(--goldl);display:grid;gap:10px;margin-top:12px}
+.srow{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--mute)}
+.srow:empty{display:none}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px;gap:12px}
+.tot strong{font:800 26px Manrope,sans-serif;white-space:nowrap}
 .sum .btn{width:100%}
 .sum .btn[aria-disabled=true]{opacity:.45;pointer-events:none}
 .sum small{color:var(--mute);font-size:13px;text-align:center}
 .viewer{position:fixed;inset:0;z-index:42;display:none;place-items:center;padding:16px;pointer-events:none}
 .v-open .viewer{display:grid}
-.vbox{pointer-events:auto;background:var(--bg);color:var(--ink);border-radius:16px;max-width:860px;width:100%;max-height:calc(100svh - 32px);overflow:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:28px;position:relative}
+.vbox{pointer-events:auto;background:#fff;color:var(--ink);border:1px solid var(--goldl);border-radius:16px;max-width:860px;width:100%;max-height:calc(100svh - 32px);overflow:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:28px;position:relative}
 .vbox .x{position:absolute;top:14px;right:14px}
 .vbox img{width:100%;height:auto;max-height:calc(100svh - 100px);object-fit:contain}
-.vbox h3{font-size:34px;margin:6px 0 4px;padding-right:44px}
+.vbox h3{font-size:30px;margin:6px 0 4px;padding-right:44px}
 .vbox dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:20px 0;font-size:15px}
 .vbox dt{color:var(--mute)}
 .vbox dd{margin:0}
@@ -271,12 +363,15 @@ footer .btn:not(.gold){border-color:#f3efe666}
 <div id="ui">
   <div class="scrim" id="scrim"></div>
   <aside class="drawer" role="dialog" aria-label="Tu pedido">
-    <header><h2>Tu pedido</h2><button class="x" id="closeCart" type="button" aria-label="Cerrar">×</button></header>
+    <header><h2 class="gt">Tu pedido</h2><button class="x" id="closeCart" type="button" aria-label="Cerrar">×</button></header>
     <div class="items" id="items"></div>
+    <p class="nudge" id="nudge"></p>
     <div class="sum">
+      <div class="srow" id="subRow"></div>
+      <div class="srow" id="lotRow"></div>
       <div class="tot"><span>Total</span><strong id="total">—</strong></div>
       <a class="btn gold" id="sendWa" href="#" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>
-      <small>Te confirmamos precio, disponibilidad y envío antes de cobrarte. Pagás por Mercado Pago o transferencia.</small>
+      <small>Te confirmamos disponibilidad y envío antes de cobrarte. Pagás por Mercado Pago o transferencia.</small>
     </div>
   </aside>
   <div class="viewer" role="dialog" aria-label="Detalle de la slab"><div class="vbox" id="vbox"></div></div>
@@ -285,29 +380,31 @@ footer .btn:not(.gold){border-color:#f3efe666}
 <script>
 {
 const WA = '5491140894433';
-// price: dejar en null para mostrar "Consultar precio"; poner un número (en ARS) para mostrarlo
+// Para cambiar el precio de una carta, editá su "price" (en ARS).
 const STOCK = [
   {id:'lycanroc',name:'Lycanroc',year:2025,set:'Battle Partners',num:'107/100',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152832176',price:35000},
-  {id:'siakam',v:2,name:'Pascal Siakam',year:2018,set:'Panini Prizm',num:'#83',variant:'Fast Break Prizm - Red',grader:'PSA',grade:10,label:'Gem Mint',cat:'Básquet',cert:'48134782',price:35000},
+  {id:'siakam',v:2,name:'Pascal Siakam',year:2018,set:'Panini Prizm',num:'#83',variant:'Fast Break Prizm - Red',grader:'PSA',grade:10,label:'Gem Mint',cat:'Sports',sport:'Básquet',cert:'48134782',price:35000},
   {id:'cetitan',name:'Cetitan',year:2024,set:'Paradise Dragona',num:'069/064',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152829248',price:35000},
-  {id:'mcgrady',v:2,name:'Tracy McGrady',year:1997,set:'SPx',num:'#42',variant:'Rookie Card',grader:'PSA',grade:7,label:'Near Mint',cat:'Básquet',cert:'62927262',price:35000},
+  {id:'mcgrady',v:2,name:'Tracy McGrady',year:1997,set:'SPx',num:'#42',variant:'Rookie Card',grader:'PSA',grade:7,label:'Near Mint',cat:'Sports',sport:'Básquet',cert:'62927262',price:35000},
   {id:'trevenant',v:2,name:"Hop's Trevenant",year:2025,set:'Mega Dream ex',num:'204/193',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152831193',price:35000},
-  {id:'terance-mann',v:2,name:'Terance Mann',year:2019,set:'Panini Donruss Optic',num:'#165',variant:'Rated Rookie',grader:'PSA',grade:10,label:'Gem Mint',cat:'Básquet',cert:'51061373',price:35000},
+  {id:'terance-mann',v:2,name:'Terance Mann',year:2019,set:'Panini Donruss Optic',num:'#165',variant:'Rated Rookie',grader:'PSA',grade:10,label:'Gem Mint',cat:'Sports',sport:'Básquet',cert:'51061373',price:35000},
   {id:'spewpa',name:'Spewpa',year:2026,set:'Nihil Zero',num:'081/080',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152834279',price:35000},
   {id:'slowking',v:2,name:'Galarian Slowking VMAX',year:2021,set:'Chilling Reign',num:'100/198',variant:'Holo',lang:'Inglés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152816055',price:35000},
-  {id:'chris-duarte',v:2,name:'Chris Duarte',year:2021,set:'Prizm',num:'#315',variant:'Mojo Prizm - Rookie',grader:'PSA',grade:9,label:'Mint',cat:'Básquet',cert:'69400792',price:35000},
-  {id:'anthony-davis',v:2,name:'Anthony Davis',year:2019,set:'Panini Prizm',num:'#222',variant:'Base',grader:'PSA',grade:9,label:'Mint',cat:'Básquet',cert:'48667524',price:35000},
+  {id:'chris-duarte',v:2,name:'Chris Duarte',year:2021,set:'Prizm',num:'#315',variant:'Mojo Prizm - Rookie',grader:'PSA',grade:9,label:'Mint',cat:'Sports',sport:'Básquet',cert:'69400792',price:35000},
+  {id:'anthony-davis',v:2,name:'Anthony Davis',year:2019,set:'Panini Prizm',num:'#222',variant:'Base',grader:'PSA',grade:9,label:'Mint',cat:'Sports',sport:'Básquet',cert:'48667524',price:35000},
   {id:'shedinja-1285',name:'Shedinja',year:2025,set:'Mega Symphonia',num:'072/063',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152831285',price:35000},
   {id:'shedinja-1288',name:'Shedinja',year:2025,set:'Mega Symphonia',num:'072/063',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152831288',price:35000},
   {id:'dustox',v:2,name:'Dustox',year:2025,set:'Mega Dream ex',num:'195/193',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152831116',price:35000},
   {id:'kleavor',name:'Kleavor',year:2022,set:'Battle Region',num:'071/067',variant:'Character Rare - Holo',lang:'Japonés',grader:'CGC',grade:8,label:'NM/Mint',cat:'Pokémon',cert:'6152832067',price:35000},
   {id:'stufful',name:'Stufful',year:2025,set:'Mega Symphonia',num:'075/063',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:8,label:'NM/Mint',cat:'Pokémon',cert:'6152833175',price:35000},
-  {id:'ryan-mathews',v:2,name:'Ryan Mathews',year:2010,set:'Score',num:'#386',variant:'Rookie Card',grader:'BCCG',grade:10,label:'Mint or Better',cat:'Fútbol americano',cert:'0002368276',price:35000},
-  {id:'heyward-bey',v:2,name:'Darrius Heyward-Bey',year:2009,set:'Score',num:'#330',variant:'Rookie Card',grader:'BCCG',grade:10,label:'Mint or Better',cat:'Fútbol americano',cert:'0002203921',price:35000},
+  {id:'ryan-mathews',v:2,name:'Ryan Mathews',year:2010,set:'Score',num:'#386',variant:'Rookie Card',grader:'BCCG',grade:10,label:'Mint or Better',cat:'Sports',sport:'Fútbol americano',cert:'0002368276',price:35000},
+  {id:'heyward-bey',v:2,name:'Darrius Heyward-Bey',year:2009,set:'Score',num:'#330',variant:'Rookie Card',grader:'BCCG',grade:10,label:'Mint or Better',cat:'Sports',sport:'Fútbol americano',cert:'0002203921',price:35000},
   {id:'glaceon',name:'Glaceon V',year:2025,set:'Gem Pack Vol. 2',num:'08 13/14',variant:'Holo',lang:'Chino simplificado',grader:'CGC',grade:7.5,label:'Near Mint+',cat:'Pokémon',cert:'6152826078',price:35000},
   {id:'sylveon',name:'Sylveon',year:2025,set:'Gem Pack Vol. 2',num:'09 05/15',variant:'Stars Holo',lang:'Chino simplificado',grader:'CGC',grade:7.5,label:'Near Mint+',cat:'Pokémon',cert:'6152826187',price:35000}
 ];
 const FAN = ['mcgrady', 'lycanroc', 'cetitan'];
+const CAT_ORDER = ['Pokémon', 'Yu-Gi-Oh!', 'Anime', 'Sports'];
+const LOTS = [{min: 10, unit: 28500}, {min: 5, unit: 30000}];
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = n => '$ ' + n.toLocaleString('es-AR');
@@ -315,20 +412,20 @@ const img = s => 'img/' + s.id + (s.v ? '-v' + s.v : '') + '.jpg';
 const by = id => STOCK.find(s => s.id === id);
 const $ = id => document.getElementById(id);
 const waUrl = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
-const priceHtml = s => s.price ? `<span class="price">${fmt(s.price)}</span>` : '<span class="price ask">Consultar precio</span>';
 
 const load = () => { try { return JSON.parse(localStorage.getItem('crown-cart')) || []; } catch (e) { return []; } };
 let cart = load().filter(by);
 const save = () => { try { localStorage.setItem('crown-cart', JSON.stringify(cart)); } catch (e) {} };
 
-const cats = ['Todos', ...new Set(STOCK.map(s => s.cat))];
+const cats = ['Todos', ...CAT_ORDER.filter(c => STOCK.some(s => s.cat === c))];
 const graders = [...new Set(STOCK.map(s => s.grader))];
 let cat = 'Todos';
 
-$('fan').innerHTML = FAN.map(by).map(s => `<img src="${img(s)}" alt="">`).join('');
-$('facts').innerHTML = `<span><strong>${STOCK.length}</strong>slabs en stock</span><span><strong>${cats.length - 1}</strong>categorías</span><span><strong>${graders.join(' · ')}</strong>empresas de grading</span>`;
+$('fan').innerHTML = FAN.map(by).filter(Boolean).map(s => `<img src="${img(s)}" alt="">`).join('');
+$('facts').innerHTML = `<span><strong>${STOCK.length}</strong>slabs en stock</span><span><strong>${graders.join(' · ')}</strong>empresas de grading</span><span><strong>Todo el país</strong>envíos por Correo Argentino</span>`;
 $('grader').insertAdjacentHTML('beforeend', graders.map(g => `<option>${esc(g)}</option>`).join(''));
 document.querySelectorAll('.waLink').forEach(a => a.href = waUrl('Hola Crown Slabs! Quería hacer una consulta.'));
+$('waMay').href = waUrl('Hola Crown Slabs! Quiero consultar por compra mayorista (lotes de 5 o 10 cartas).');
 
 const renderCats = () => {
   $('cats').innerHTML = cats.map(c => {
@@ -341,38 +438,46 @@ const addBtn = s => {
   const inC = cart.includes(s.id);
   return `<button class="btn${inC ? ' in' : ''}" type="button" data-add="${esc(s.id)}">${inC ? 'En tu pedido ✓' : 'Agregar'}</button>`;
 };
+const metaTxt = s => [s.sport ? s.cat + ' · ' + s.sport : s.cat, s.year, s.lang].filter(Boolean).map(esc).join(' · ');
 
 const render = () => {
   const q = $('q').value.trim().toLowerCase(), gr = $('grader').value, so = $('sort').value;
-  const list = STOCK.filter(s => (cat === 'Todos' || s.cat === cat) && (!gr || s.grader === gr) && (!q || [s.name, s.set, s.variant, s.num].join(' ').toLowerCase().includes(q)));
-  if (so === 'lo') list.sort((a, b) => (a.price || 1e12) - (b.price || 1e12));
-  if (so === 'hi') list.sort((a, b) => (b.price || 0) - (a.price || 0));
+  const list = STOCK.filter(s => (cat === 'Todos' || s.cat === cat) && (!gr || s.grader === gr) && (!q || [s.name, s.set, s.variant, s.num, s.sport || ''].join(' ').toLowerCase().includes(q)));
   if (so === 'grade') list.sort((a, b) => b.grade - a.grade);
   if (so === 'new') list.sort((a, b) => b.year - a.year);
   if (so === 'old') list.sort((a, b) => a.year - b.year);
-  $('count').textContent = list.length === 1 ? '1 slab' : list.length + ' slabs';
+  $('count').textContent = (list.length === 1 ? '1 slab' : list.length + ' slabs') + ' · ' + fmt(35000) + ' c/u · precios por lote desde 5 cartas';
   $('grid').innerHTML = list.length ? list.map(s => `<article class="lot">
       <button class="shot" type="button" data-view="${esc(s.id)}" aria-label="Ver ${esc(s.name)} en grande"><img src="${img(s)}" alt="${esc(s.name)} ${esc(s.grader)} ${esc(s.grade)}" loading="lazy" width="600" height="1000"></button>
-      <span class="meta">${esc(s.cat)} · ${esc(s.year)}${s.lang ? ' · ' + esc(s.lang) : ''}</span>
+      <span class="meta">${metaTxt(s)}</span>
       <h3>${esc(s.name)}</h3>
       <p class="set">${esc(s.set)} ${esc(s.num)} · ${esc(s.variant)}</p>
       <span class="grade">${esc(s.grader)} ${esc(s.grade)} · ${esc(s.label)}</span>
-      <div class="row">${priceHtml(s)}${addBtn(s)}</div>
+      <div class="row"><span class="price">${fmt(s.price)}</span>${addBtn(s)}</div>
     </article>`).join('') : '<p class="empty">No hay slabs con esos filtros. Probá con otra búsqueda o escribinos.</p>';
 };
 
-const line = s => `• ${s.name} — ${s.set} ${s.num} (${s.variant}) — ${s.grader} ${s.grade} — Cert. ${s.cert}${s.price ? ' — ' + fmt(s.price) : ''}`;
+const lotFor = n => LOTS.find(l => n >= l.min) || null;
+const line = s => `• ${s.name} — ${s.set} ${s.num} (${s.variant}) — ${s.grader} ${s.grade} — Cert. ${s.cert}`;
 const renderCart = () => {
   const items = cart.map(by).filter(Boolean);
-  $('cartCount').textContent = items.length;
-  const priced = items.length && items.every(s => s.price);
-  const total = items.reduce((a, s) => a + (s.price || 0), 0);
-  $('total').textContent = !items.length ? '—' : priced ? fmt(total) : 'A confirmar';
-  $('items').innerHTML = items.length ? items.map(s => `<div class="it"><img src="${img(s)}" alt=""><div><b>${esc(s.name)}</b><small>${esc(s.grader)} ${esc(s.grade)} · Cert. ${esc(s.cert)}</small><br><button class="rm" type="button" data-rm="${esc(s.id)}">Quitar</button></div><span class="p">${s.price ? fmt(s.price) : ''}</span></div>`).join('')
+  const n = items.length;
+  $('cartCount').textContent = n;
+  const sub = items.reduce((a, s) => a + s.price, 0);
+  const lot = lotFor(n);
+  const total = lot ? items.reduce((a, s) => a + Math.min(s.price, lot.unit), 0) : sub;
+  $('subRow').innerHTML = lot ? `<span>Subtotal</span><span>${fmt(sub)}</span>` : '';
+  $('lotRow').innerHTML = lot ? `<span>Precio por lote (${fmt(lot.unit)} c/u)</span><span>− ${fmt(sub - total)}</span>` : '';
+  $('total').textContent = n ? fmt(total) : '—';
+  const need = n < 5 ? 5 - n : n < 10 ? 10 - n : 0;
+  $('nudge').textContent = !n ? '' : n < 5 ? `Sumá ${need} ${need === 1 ? 'slab' : 'slabs'} más y pagás ${fmt(30000)} c/u (lote de 5).`
+    : n < 10 ? `¡Precio de lote aplicado! Sumá ${need} más y pagás ${fmt(28500)} c/u (lote de 10).` : '¡Precio de lote de 10 aplicado!';
+  $('items').innerHTML = n ? items.map(s => `<div class="it"><img src="${img(s)}" alt=""><div><b>${esc(s.name)}</b><small>${esc(s.grader)} ${esc(s.grade)} · Cert. ${esc(s.cert)}</small><br><button class="rm" type="button" data-rm="${esc(s.id)}">Quitar</button></div><span class="p">${fmt(lot ? Math.min(s.price, lot.unit) : s.price)}</span></div>`).join('')
     : '<p class="empty">Todavía no agregaste slabs.</p>';
-  const msg = 'Hola Crown Slabs! Quiero avanzar con este pedido:\n' + items.map(line).join('\n') + (priced ? `\n\nTotal: ${fmt(total)}` : '') + '\n\n¿Me confirman precio, disponibilidad y envío?';
-  $('sendWa').href = items.length ? waUrl(msg) : '#';
-  $('sendWa').setAttribute('aria-disabled', items.length ? 'false' : 'true');
+  const msg = 'Hola Crown Slabs! Quiero avanzar con este pedido:\n' + items.map(line).join('\n')
+    + (lot ? `\n\nPrecio por lote (${n} slabs): ${fmt(lot.unit)} c/u` : '') + `\nTotal: ${fmt(total)}` + '\n\n¿Me confirman disponibilidad y envío?';
+  $('sendWa').href = n ? waUrl(msg) : '#';
+  $('sendWa').setAttribute('aria-disabled', n ? 'false' : 'true');
 };
 
 const certUrl = s => s.grader === 'PSA' ? `https://www.psacard.com/cert/${s.cert}` : s.grader === 'CGC' ? `https://www.cgccards.com/certlookup/${s.cert}/` : '';
@@ -383,7 +488,7 @@ const renderViewer = () => {
   $('vbox').innerHTML = `<button class="x" type="button" data-close aria-label="Cerrar">×</button>
     <img src="${img(s)}" alt="${esc(s.name)} ${esc(s.grader)} ${esc(s.grade)}">
     <div>
-      <span class="meta">${esc(s.cat)} · ${esc(s.year)}</span>
+      <span class="meta">${metaTxt(s)}</span>
       <h3>${esc(s.name)}</h3>
       <span class="grade">${esc(s.grader)} ${esc(s.grade)} · ${esc(s.label)}</span>
       <dl>
@@ -392,7 +497,7 @@ const renderViewer = () => {
         <dt>Variante</dt><dd>${esc(s.variant)}</dd>
         ${s.lang ? `<dt>Idioma</dt><dd>${esc(s.lang)}</dd>` : ''}
         <dt>Certificado</dt><dd>${esc(s.grader)} #${esc(s.cert)}${cu ? ` · <a href="${cu}" target="_blank" rel="noopener">verificar</a>` : ''}</dd>
-        <dt>Precio</dt><dd>${s.price ? fmt(s.price) : 'Consultar'}</dd>
+        <dt>Precio</dt><dd>${fmt(s.price)} · por lote desde ${fmt(28500)}</dd>
       </dl>
       <div class="acts">${addBtn(s)}<a class="btn" href="${waUrl('Hola Crown Slabs! Me interesa esta slab:\n' + line(s))}" target="_blank" rel="noopener">Consultar</a></div>
     </div>`;
@@ -418,7 +523,6 @@ document.addEventListener('click', e => {
   if (a) { const id = a.dataset.add; toggle(id); if (cart.includes(id) && !ui.classList.contains('v-open')) openCart(true); return; }
   const v = e.target.closest('[data-view]'); if (v) { openView(v.dataset.view); return; }
   if (e.target.closest('[data-close]')) { closeAll(); return; }
-  if (e.target.classList.contains('viewer')) closeAll();
   const r = e.target.closest('[data-rm]'); if (r) toggle(r.dataset.rm);
 });
 
