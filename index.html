@@ -382,6 +382,10 @@ footer p{color:var(--mute);margin:8px 0 0}
 const WA = '5491140894433';
 // Para cambiar el precio de una carta, editá su "price" (en ARS).
 const STOCK = [
+  {id:'pikachu-30th',name:'Pikachu 30° Aniversario',year:2026,set:'30th Celebration (30thC)',num:'10 diseños disponibles',variant:'Holo · ilustraciones distintas',lang:'Chino simplificado',grader:'',grade:10,label:'Gem Mint',cat:'Pokémon',cert:'',price:35000,short:'10 diseños distintos, todos 10 Gem Mint. Elegí el tuyo.',note:'Tengo 10 Pikachus distintos, todos nota 10 Gem Mint: 017, 019, 020, 021, 022, 023, 024 (nota 10*), 025, 044 y 045 /103. Precio por unidad: $ 35.000 c/u. Decinos cuál o cuáles querés.'},
+  {id:'pawniard',name:'Pawniard',year:2025,set:'Black Bolt',num:'147/086',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152826222',price:35000},
+  {id:'ninjask',name:'Ninjask',year:2025,set:'Mega Symphonia',num:'065/063',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152832158',price:35000},
+  {id:'flygon',name:'Flygon ex',year:2024,set:'Paradise Dragona',num:'027/064',variant:'Double Rare (RR) - Holo',lang:'Japonés',grader:'',grade:8,label:'NM-MT',cat:'Pokémon',cert:'',price:35000},
   {id:'lycanroc',name:'Lycanroc',year:2025,set:'Battle Partners',num:'107/100',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152832176',price:35000},
   {id:'siakam',v:2,name:'Pascal Siakam',year:2018,set:'Panini Prizm',num:'#83',variant:'Fast Break Prizm - Red',grader:'PSA',grade:10,label:'Gem Mint',cat:'Sports',sport:'Básquet',cert:'48134782',price:35000},
   {id:'cetitan',name:'Cetitan',year:2024,set:'Paradise Dragona',num:'069/064',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152829248',price:35000},
@@ -404,6 +408,8 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const fmt = n => '$ ' + n.toLocaleString('es-AR');
 const img = s => 'img/' + s.id + (s.v ? '-v' + s.v : '') + '.jpg';
 const by = id => STOCK.find(s => s.id === id);
+const gtxt = s => (s.grader ? s.grader + ' ' : 'Nota ') + s.grade;
+const ctxt = s => s.cert ? ' · Cert. ' + s.cert : '';
 const $ = id => document.getElementById(id);
 const waUrl = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 
@@ -412,7 +418,7 @@ let cart = load().filter(by);
 const save = () => { try { localStorage.setItem('crown-cart', JSON.stringify(cart)); } catch (e) {} };
 
 const cats = ['Todos', ...CAT_ORDER.filter(c => STOCK.some(s => s.cat === c))];
-const graders = [...new Set(STOCK.map(s => s.grader))];
+const graders = [...new Set(STOCK.map(s => s.grader).filter(Boolean))];
 let cat = 'Todos';
 
 $('fan').innerHTML = FAN.map(by).filter(Boolean).map(s => `<img src="${img(s)}" alt="">`).join('');
@@ -446,13 +452,14 @@ const render = () => {
       <span class="meta">${metaTxt(s)}</span>
       <h3>${esc(s.name)}</h3>
       <p class="set">${esc(s.set)} ${esc(s.num)} · ${esc(s.variant)}</p>
-      <span class="grade">${esc(s.grader)} ${esc(s.grade)} · ${esc(s.label)}</span>
+      <span class="grade">${esc(gtxt(s))} · ${esc(s.label)}</span>
+      ${s.short ? `<p class="set" style="margin-top:8px">${esc(s.short)}</p>` : ''}
       <div class="row"><span class="price">${fmt(s.price)}</span>${addBtn(s)}</div>
     </article>`).join('') : '<p class="empty">No hay slabs con esos filtros. Probá con otra búsqueda o escribinos.</p>';
 };
 
 const lotFor = n => LOTS.find(l => n >= l.min) || null;
-const line = s => `• ${s.name} — ${s.set} ${s.num} (${s.variant}) — ${s.grader} ${s.grade} — Cert. ${s.cert}`;
+const line = s => `• ${s.name} — ${s.set} ${s.note ? '(indicar cuál)' : s.num} (${s.variant}) — ${gtxt(s)}${s.cert ? ' — Cert. ' + s.cert : ''}`;
 const renderCart = () => {
   const items = cart.map(by).filter(Boolean);
   const n = items.length;
@@ -466,7 +473,7 @@ const renderCart = () => {
   const need = n < 5 ? 5 - n : n < 10 ? 10 - n : 0;
   $('nudge').textContent = !n ? '' : n < 5 ? `Sumá ${need} ${need === 1 ? 'slab' : 'slabs'} más y pagás ${fmt(30000)} c/u (lote de 5).`
     : n < 10 ? `¡Precio de lote aplicado! Sumá ${need} más y pagás ${fmt(28500)} c/u (lote de 10).` : '¡Precio de lote de 10 aplicado!';
-  $('items').innerHTML = n ? items.map(s => `<div class="it"><img src="${img(s)}" alt=""><div><b>${esc(s.name)}</b><small>${esc(s.grader)} ${esc(s.grade)} · Cert. ${esc(s.cert)}</small><br><button class="rm" type="button" data-rm="${esc(s.id)}">Quitar</button></div><span class="p">${fmt(lot ? Math.min(s.price, lot.unit) : s.price)}</span></div>`).join('')
+  $('items').innerHTML = n ? items.map(s => `<div class="it"><img src="${img(s)}" alt=""><div><b>${esc(s.name)}</b><small>${esc(gtxt(s))}${esc(ctxt(s))}</small><br><button class="rm" type="button" data-rm="${esc(s.id)}">Quitar</button></div><span class="p">${fmt(lot ? Math.min(s.price, lot.unit) : s.price)}</span></div>`).join('')
     : '<p class="empty">Todavía no agregaste slabs.</p>';
   const msg = 'Hola Crown Slabs! Quiero avanzar con este pedido:\n' + items.map(line).join('\n')
     + (lot ? `\n\nPrecio por lote (${n} slabs): ${fmt(lot.unit)} c/u` : '') + `\nTotal: ${fmt(total)}` + '\n\n¿Me confirman disponibilidad y envío?';
@@ -474,7 +481,7 @@ const renderCart = () => {
   $('sendWa').setAttribute('aria-disabled', n ? 'false' : 'true');
 };
 
-const certUrl = s => s.grader === 'PSA' ? `https://www.psacard.com/cert/${s.cert}` : s.grader === 'CGC' ? `https://www.cgccards.com/certlookup/${s.cert}/` : '';
+const certUrl = s => !s.cert ? '' : s.grader === 'PSA' ? `https://www.psacard.com/cert/${s.cert}` : s.grader === 'CGC' ? `https://www.cgccards.com/certlookup/${s.cert}/` : '';
 let viewing = null;
 const renderViewer = () => {
   const s = by(viewing); if (!s) return;
@@ -484,13 +491,14 @@ const renderViewer = () => {
     <div>
       <span class="meta">${metaTxt(s)}</span>
       <h3>${esc(s.name)}</h3>
-      <span class="grade">${esc(s.grader)} ${esc(s.grade)} · ${esc(s.label)}</span>
+      <span class="grade">${esc(gtxt(s))} · ${esc(s.label)}</span>
+      ${s.note ? `<p style="margin:14px 0 0;color:var(--mute)">${esc(s.note)}</p>` : ''}
       <dl>
         <dt>Colección</dt><dd>${esc(s.set)}</dd>
         <dt>Número</dt><dd>${esc(s.num)}</dd>
         <dt>Variante</dt><dd>${esc(s.variant)}</dd>
         ${s.lang ? `<dt>Idioma</dt><dd>${esc(s.lang)}</dd>` : ''}
-        <dt>Certificado</dt><dd>${esc(s.grader)} #${esc(s.cert)}${cu ? ` · <a href="${cu}" target="_blank" rel="noopener">verificar</a>` : ''}</dd>
+        ${s.cert ? `<dt>Certificado</dt><dd>${esc(s.grader)} #${esc(s.cert)}${cu ? ` · <a href="${cu}" target="_blank" rel="noopener">verificar</a>` : ''}</dd>` : ''}
         <dt>Precio</dt><dd>${fmt(s.price)} · por lote desde ${fmt(28500)}</dd>
       </dl>
       <div class="acts">${addBtn(s)}<a class="btn" href="${waUrl('Hola Crown Slabs! Me interesa esta slab:\n' + line(s))}" target="_blank" rel="noopener">Consultar</a></div>
