@@ -107,7 +107,7 @@ nav ul a:hover{color:var(--goldd)}
     <div class="txt">
       <h1><span class="gt">Cartas gradeadas</span><span class="l2"><span class="gt">de colección</span></span></h1>
       <div class="rest">
-        <p>Slabs de Pokémon, Yu-Gi-Oh!, Anime y Sports, certificadas por PSA, CGC y otras empresas de grading. Todo lo que ves está en stock y fotografiado por nosotros.</p>
+        <p>Slabs de Pokémon y Sports (fútbol, básquet y fútbol americano), certificadas por PSA, CGC y otras empresas de grading. Todo lo que ves está en stock y fotografiado por nosotros.</p>
         <div class="acts">
           <a class="btn gold" href="#stock">Ver el stock</a>
           <a class="btn waLink" href="#" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
@@ -399,15 +399,29 @@ const STOCK = [
   {id:'sylveon-ap',name:"Sylveon",year:2025,set:'CBB2C',num:'0909/15',variant:'Holo',lang:'Chino simplificado',grader:'',grade:7,label:'NM',cat:'Pokémon',cert:'8558308236',price:35000,short:'Subnotas: centrado 9.5 · esquinas 10 · bordes 8.5 · superficie 6.5.'},
   {id:'greedent',name:"Arven's Greedent",year:2025,set:'Hot Air Arena',num:'075/053',variant:'Art Rare (Secret) - Holo',lang:'Japonés',grader:'AGS',grade:9.5,label:'Mint+',cat:'Pokémon',cert:'00640645',price:35000},
   {id:'clodsire',name:'Paldean Clodsire ex',year:2023,set:'Shiny Treasure ex',num:'332/190',variant:'SSR (Shiny Super Rare)',lang:'Japonés',grader:'JBH',grade:9.5,label:'Gem Mint',cat:'Pokémon',cert:'',price:35000,short:'Subnotas: esquinas 9.5 · bordes 10 · superficie 10 · centrado 9.5.',note:'Gradeada por JBH (Joyful Box House) con subnotas: esquinas 9.5, bordes 10, superficie 10 y centrado 9.5.'},
-  {id:'immobile',name:'Ciro Immobile',year:2021,set:'Panini Donruss Soccer · Road to Qatar 2022',num:'#79',variant:'Base',grader:'Gradex',grade:8,label:'NM-MT',cat:'Sports',sport:'Fútbol',cert:'',price:35000},
   {id:'nidoqueen',name:"Team Rocket's Nidoqueen",year:2025,set:'Destined Rivals',num:'116/182',variant:'Uncommon',lang:'Inglés',grader:'Gradex',grade:7,label:'Near Mint',cat:'Pokémon',cert:'',price:35000},
   {id:'suicune',name:'Suicune',year:2025,set:'Phantasmal Flames',num:'026/094',variant:'Reverse Holo',lang:'Inglés',grader:'CGC2',grade:8,label:'NM-MT',cat:'Pokémon',cert:'5013250',price:35000},
   {id:'pikachu-30th',multi:true,name:'Pikachu 30° Aniversario',year:2026,set:'30th Celebration (30thC)',num:'10 diseños disponibles',variant:'Holo · ilustraciones distintas',lang:'Chino simplificado',grader:'ZZ',grade:10,label:'Gem Mint',cat:'Pokémon',cert:'',price:35000,short:'10 diseños distintos, todos 10 Gem Mint. Elegí el tuyo.',note:'Tengo 10 Pikachus distintos, todos nota 10 Gem Mint: 017, 019, 020, 021, 022, 023, 024 (nota 10*), 025, 044 y 045 /103. Precio por unidad: $ 35.000 c/u. Decinos cuál o cuáles querés.'},
   {id:'flygon',name:'Flygon ex',year:2024,set:'Paradise Dragona',num:'027/064',variant:'Double Rare (RR) - Holo',lang:'Japonés',grader:'Gradex',grade:8,label:'NM-MT',cat:'Pokémon',cert:'',price:35000},
-  {id:'siakam',v:2,name:'Pascal Siakam',year:2018,set:'Panini Prizm',num:'#83',variant:'Fast Break Prizm - Red',grader:'PSA',grade:10,label:'Gem Mint',cat:'Sports',sport:'Básquet',cert:'48134782',price:35000},
-  {id:'terance-mann',v:2,name:'Terance Mann',year:2019,set:'Panini Donruss Optic',num:'#165',variant:'Rated Rookie',grader:'PSA',grade:10,label:'Gem Mint',cat:'Sports',sport:'Básquet',cert:'51061373',price:35000},
-  {id:'chris-duarte',v:2,name:'Chris Duarte',year:2021,set:'Prizm',num:'#315',variant:'Mojo Prizm - Rookie',grader:'PSA',grade:9,label:'Mint',cat:'Sports',sport:'Básquet',cert:'69400792',price:35000},
   {id:'shedinja-1288',name:'Shedinja',year:2025,set:'Mega Symphonia',num:'072/063',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152831288',price:35000},
+  {id:'mitchell',name:"Donovan Mitchell",year:2023,set:"Panini Select",num:'#38',variant:"Red Ice",grader:'JBH',grade:9.5,label:'Gem Mint',cat:'Sports',sport:'Básquet',cert:'',price:35000,short:'Subnotas: esquinas 10 · bordes 9.5 · superficie 9.5 · centrado 9.5.'},
+  {id:'garland',name:"Darius Garland",year:2021,set:"Panini Obsidian",num:'#73',variant:"Electric Etch Asia",grader:'',grade:9,label:'Mint',cat:'Sports',sport:'Básquet',cert:'5312450560',price:35000,short:'Subnotas: centrado 9.5 · esquinas 9 · bordes 9.5 · superficie 9.'},
+  {id:'adebayo',name:"Bam Adebayo",year:2021,set:"Panini Donruss Optic",num:'#4',variant:"Air Defense",grader:'JBH',grade:8.5,label:'NM-MT+',cat:'Sports',sport:'Básquet',cert:'',price:35000,short:'Subnotas: esquinas 9.5 · bordes 9 · superficie 8 · centrado 9.5.'},
+  {id:'sochan',name:"Jeremy Sochan",year:2022,set:"Panini Chronicles (Absolute)",num:'#107',variant:"Rookie Card",grader:'',grade:8,label:'NM-MT',cat:'Sports',sport:'Básquet',cert:'8539240370',price:35000,short:'Subnotas: centrado 9.5 · esquinas 9.5 · bordes 9.5 · superficie 7.5.'},
+  {id:'kispert',name:"Corey Kispert",year:2022,set:"Panini Court Kings",num:'#23',variant:"Rookie Card",grader:'',grade:8,label:'NM-MT',cat:'Sports',sport:'Básquet',cert:'8928206843',price:35000,short:'Subnotas: centrado 10 · esquinas 9 · bordes 7.5 · superficie 8.'},
+  {id:'harry-gray',name:"Harry Gray",year:2026,set:"Topps Finest",num:'#XB-21',variant:"Unexpected Brilliance",grader:'JBH',grade:10,label:'Pristine',cat:'Sports',sport:'Fútbol',cert:'',price:35000,short:'Subnotas: esquinas 10 · bordes 10 · superficie 10 · centrado 9.5.'},
+  {id:'sane',name:"Leroy Sané",year:2022,set:"Topps UCL",num:'#170',variant:"Green",grader:'JBH',grade:9,label:'Mint',cat:'Sports',sport:'Fútbol',cert:'',price:35000,short:'Subnotas: esquinas 8.5 · bordes 9 · superficie 9.5 · centrado 10.'},
+  {id:'inigo-martinez',name:"Iñigo Martínez",year:2023,set:"DAKA FC Barcelona",num:'#NO-22',variant:"Gold Holocene",grader:'CGC',grade:9,label:'Mint',cat:'Sports',sport:'Fútbol',cert:'6012845234',price:35000},
+  {id:'luis-diaz',name:"Luis Díaz",year:2021,set:"Panini Donruss Soccer · Road to Qatar 2022",num:'#36',variant:"Base",grader:'Gradex',grade:9,label:'Mint',cat:'Sports',sport:'Fútbol',cert:'',price:35000},
+  {id:'immobile',v:3,name:"Ciro Immobile",year:2021,set:"Panini Donruss Soccer · Road to Qatar 2022",num:'#79',variant:"Base",grader:'Gradex',grade:8,label:'NM-MT',cat:'Sports',sport:'Fútbol',cert:'',price:35000},
+  {id:'klich',name:"Mateusz Klich",year:2021,set:"Panini Donruss Soccer · Road to Qatar 2022",num:'#111',variant:"Base",grader:'Gradex',grade:8,label:'NM-MT',cat:'Sports',sport:'Fútbol',cert:'',price:35000},
+  {id:'unai-simon',name:"Unai Simón",year:2021,set:"Panini Donruss Soccer · Road to Qatar 2022",num:'#130',variant:"Base",grader:'Gradex',grade:8,label:'NM-MT',cat:'Sports',sport:'Fútbol',cert:'',price:35000},
+  {id:'de-paul',name:"Rodrigo De Paul",year:2022,set:"Panini Select La Liga",num:'#5',variant:"Base",grader:'JBH',grade:8,label:'NM-MT',cat:'Sports',sport:'Fútbol',cert:'',price:35000,short:'Subnotas: esquinas 10 · bordes 9 · superficie 7.5 · centrado 10.'},
+  {id:'verratti',name:"Marco Verratti",year:2020,set:"Topps Chrome Match Attax UCL & UEL",num:'#102',variant:"All-Rounder",grader:'Gradex',grade:7,label:'Near Mint',cat:'Sports',sport:'Fútbol',cert:'',price:35000},
+  {id:'ndidi',name:"Wilfred Ndidi",year:2020,set:"Topps Chrome Match Attax UCL & UEL",num:'#28',variant:"Base",grader:'Gradex',grade:6,label:'EXC-NM',cat:'Sports',sport:'Fútbol',cert:'',price:35000},
+  {id:'barnes',name:"Harvey Barnes",year:2020,set:"Topps Chrome Match Attax UCL & UEL",num:'#154',variant:"Rising Star",grader:'Gradex',grade:6,label:'EXC-NM',cat:'Sports',sport:'Fútbol',cert:'',price:35000},
+  {id:'heyward-bey',v:3,name:"Darrius Heyward-Bey",year:2009,set:"Score",num:'#330',variant:"Rookie Card",grader:'BCCG',grade:10,label:'Mint or Better',cat:'Sports',sport:'Fútbol americano',cert:'0002203921',price:35000},
+  {id:'ryan-mathews',v:3,name:"Ryan Mathews",year:2010,set:"Score",num:'#386',variant:"Rookie Card",grader:'BCCG',grade:10,label:'Mint or Better',cat:'Sports',sport:'Fútbol americano',cert:'0002368276',price:35000},
 ];
 const FAN = ['greedent', 'pikachu-30th', 'clodsire'];
 const CAT_ORDER = ['Pokémon', 'Yu-Gi-Oh!', 'Anime', 'Sports'];
