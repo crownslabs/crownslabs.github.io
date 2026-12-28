@@ -382,36 +382,34 @@ footer p{color:var(--mute);margin:8px 0 0}
 const WA = '5491140894433';
 // Para cambiar el precio de una carta, editá su "price" (en ARS).
 const STOCK = [
+  {id:'kangaskhan',name:"Kangaskhan ex",year:2025,set:'Collect 151',num:'182/151',variant:'Super Rare - Holo',lang:'Chino simplificado',grader:'CGC',grade:8.5,label:'NM/Mint+',cat:'Pokémon',cert:'6195396034',price:35000},
+  {id:'trevenant-8',name:"Hop's Trevenant",year:2025,set:'Mega Dream ex',num:'204/193',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:8,label:'NM/Mint',cat:'Pokémon',cert:'6152826173',price:35000},
+  {id:'toxtricity',name:"Toxtricity",year:2025,set:'Phantasmal Flames',num:'068/094',variant:'Holo',lang:'Inglés',grader:'Gradex',grade:9,label:'Mint',cat:'Pokémon',cert:'',price:35000},
+  {id:'dubwool',name:"Hop's Dubwool",year:2025,set:'Mega Dream ex',num:'142/193',variant:'Holo',lang:'Japonés',grader:'Gradex',grade:9,label:'Mint',cat:'Pokémon',cert:'',price:35000},
+  {id:'eternatus',name:"Eternatus",year:2024,set:'Surging Sparks',num:'141/191',variant:'Holo',lang:'Portugués',grader:'Gradex',grade:8,label:'NM-MT',cat:'Pokémon',cert:'',price:35000},
+  {id:'latios',name:"Latios",year:2026,set:'Gem Pack Vol.5',num:'13 05/07',variant:'Master Ball Reverse Holo',lang:'Chino simplificado',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6195396097',price:35000},
+  {id:'absol',name:"Absol",year:2025,set:'Gem Pack Vol.3',num:'08 05/07',variant:'Master Ball Reverse Holo',lang:'Chino simplificado',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6195396076',price:35000},
+  {id:'houndoom',name:"Houndoom",year:2026,set:'Gem Pack Vol.5',num:'08 05/07',variant:'Master Ball Reverse Holo',lang:'Chino simplificado',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6195396094',price:35000},
+  {id:'tentacruel',name:"Tentacruel",year:2025,set:'Collect 151',num:'073/151',variant:'Master Ball Reverse Holo',lang:'Chino simplificado',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6195396064',price:35000},
+  {id:'machoke',name:"Machoke",year:2025,set:'Collect 151',num:'067/151',variant:'Master Ball Reverse Holo',lang:'Chino simplificado',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6195396063',price:35000},
+  {id:'clefable',name:"Clefable",year:2025,set:'Gem Pack Vol.3',num:'01 05/07',variant:'Master Ball Reverse Holo',lang:'Chino simplificado',grader:'CGC',grade:8.5,label:'NM/Mint+',cat:'Pokémon',cert:'6195396082',price:35000},
+  {id:'glaceon',name:"Glaceon V",year:2025,set:'Gem Pack Vol.2',num:'08 13/14',variant:'Holo',lang:'Chino simplificado',grader:'CGC',grade:7.5,label:'Near Mint+',cat:'Pokémon',cert:'6152826078',price:35000},
+  {id:'meowth',name:"Meowth",year:2025,set:'Gem Pack Vol.3',num:'02 05/07',variant:'Master Ball Reverse Holo',lang:'Chino simplificado',grader:'CGC',grade:7.5,label:'Near Mint+',cat:'Pokémon',cert:'6195396080',price:35000},
+  {id:'milcery',name:"Milcery",year:2026,set:'Gem Pack Vol.5',num:'21 05/07',variant:'Master Ball Reverse Holo',lang:'Chino simplificado',grader:'CGC',grade:7.5,label:'Near Mint+',cat:'Pokémon',cert:'6195396086',price:35000},
+  {id:'sylveon-ap',name:"Sylveon",year:2025,set:'CBB2C',num:'0909/15',variant:'Holo',lang:'Chino simplificado',grader:'',grade:7,label:'NM',cat:'Pokémon',cert:'8558308236',price:35000,short:'Subnotas: centrado 9.5 · esquinas 10 · bordes 8.5 · superficie 6.5.'},
   {id:'greedent',name:"Arven's Greedent",year:2025,set:'Hot Air Arena',num:'075/053',variant:'Art Rare (Secret) - Holo',lang:'Japonés',grader:'AGS',grade:9.5,label:'Mint+',cat:'Pokémon',cert:'00640645',price:35000},
   {id:'clodsire',name:'Paldean Clodsire ex',year:2023,set:'Shiny Treasure ex',num:'332/190',variant:'SSR (Shiny Super Rare)',lang:'Japonés',grader:'JBH',grade:9.5,label:'Gem Mint',cat:'Pokémon',cert:'',price:35000,short:'Subnotas: esquinas 9.5 · bordes 10 · superficie 10 · centrado 9.5.',note:'Gradeada por JBH (Joyful Box House) con subnotas: esquinas 9.5, bordes 10, superficie 10 y centrado 9.5.'},
   {id:'immobile',name:'Ciro Immobile',year:2021,set:'Panini Donruss Soccer · Road to Qatar 2022',num:'#79',variant:'Base',grader:'Gradex',grade:8,label:'NM-MT',cat:'Sports',sport:'Fútbol',cert:'',price:35000},
-  {id:'nidoking',name:'Nidoking',year:2023,set:'Scarlet & Violet 151',num:'034/165',variant:'Holo Rare',lang:'Inglés',grader:'Gradex',grade:8,label:'NM-MT',cat:'Pokémon',cert:'',price:35000},
   {id:'nidoqueen',name:"Team Rocket's Nidoqueen",year:2025,set:'Destined Rivals',num:'116/182',variant:'Uncommon',lang:'Inglés',grader:'Gradex',grade:7,label:'Near Mint',cat:'Pokémon',cert:'',price:35000},
-  {id:'porygon-z',name:'Porygon-Z',year:2025,set:'Travel Special Pack',num:'114/052',variant:'Holo',lang:'Chino simplificado',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6192050003',price:35000},
-  {id:'mienshao',name:'Mienshao',year:2023,set:'Ancient Roar',num:'072/066',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152829138',price:35000},
-  {id:'iron-thorns',name:'Iron Thorns',year:2024,set:'Cyber Judge',num:'077/071',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152832233',price:35000},
-  {id:'beedrill',name:'Beedrill',year:2016,set:'Evolutions',num:'7/108',variant:'Rare',lang:'Inglés',grader:'Gradex',grade:7,label:'Near Mint',cat:'Pokémon',cert:'',price:35000},
-  {id:'zeraora',name:'Zeraora',year:2025,set:'Mega Dream ex',num:'055/193',variant:'Holo',lang:'Japonés',grader:'Gradex',grade:9,label:'Mint',cat:'Pokémon',cert:'',price:35000},
   {id:'suicune',name:'Suicune',year:2025,set:'Phantasmal Flames',num:'026/094',variant:'Reverse Holo',lang:'Inglés',grader:'CGC2',grade:8,label:'NM-MT',cat:'Pokémon',cert:'5013250',price:35000},
   {id:'pikachu-30th',multi:true,name:'Pikachu 30° Aniversario',year:2026,set:'30th Celebration (30thC)',num:'10 diseños disponibles',variant:'Holo · ilustraciones distintas',lang:'Chino simplificado',grader:'ZZ',grade:10,label:'Gem Mint',cat:'Pokémon',cert:'',price:35000,short:'10 diseños distintos, todos 10 Gem Mint. Elegí el tuyo.',note:'Tengo 10 Pikachus distintos, todos nota 10 Gem Mint: 017, 019, 020, 021, 022, 023, 024 (nota 10*), 025, 044 y 045 /103. Precio por unidad: $ 35.000 c/u. Decinos cuál o cuáles querés.'},
-  {id:'pawniard',name:'Pawniard',year:2025,set:'Black Bolt',num:'147/086',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152826222',price:35000},
-  {id:'ninjask',name:'Ninjask',year:2025,set:'Mega Symphonia',num:'065/063',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152832158',price:35000},
   {id:'flygon',name:'Flygon ex',year:2024,set:'Paradise Dragona',num:'027/064',variant:'Double Rare (RR) - Holo',lang:'Japonés',grader:'Gradex',grade:8,label:'NM-MT',cat:'Pokémon',cert:'',price:35000},
-  {id:'lycanroc',name:'Lycanroc',year:2025,set:'Battle Partners',num:'107/100',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152832176',price:35000},
   {id:'siakam',v:2,name:'Pascal Siakam',year:2018,set:'Panini Prizm',num:'#83',variant:'Fast Break Prizm - Red',grader:'PSA',grade:10,label:'Gem Mint',cat:'Sports',sport:'Básquet',cert:'48134782',price:35000},
-  {id:'cetitan',name:'Cetitan',year:2024,set:'Paradise Dragona',num:'069/064',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152829248',price:35000},
-  {id:'trevenant',v:2,name:"Hop's Trevenant",year:2025,set:'Mega Dream ex',num:'204/193',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152831193',price:35000},
   {id:'terance-mann',v:2,name:'Terance Mann',year:2019,set:'Panini Donruss Optic',num:'#165',variant:'Rated Rookie',grader:'PSA',grade:10,label:'Gem Mint',cat:'Sports',sport:'Básquet',cert:'51061373',price:35000},
-  {id:'spewpa',name:'Spewpa',year:2026,set:'Nihil Zero',num:'081/080',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152834279',price:35000},
-  {id:'slowking',v:2,name:'Galarian Slowking VMAX',year:2021,set:'Chilling Reign',num:'100/198',variant:'Holo',lang:'Inglés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152816055',price:35000},
   {id:'chris-duarte',v:2,name:'Chris Duarte',year:2021,set:'Prizm',num:'#315',variant:'Mojo Prizm - Rookie',grader:'PSA',grade:9,label:'Mint',cat:'Sports',sport:'Básquet',cert:'69400792',price:35000},
   {id:'shedinja-1288',name:'Shedinja',year:2025,set:'Mega Symphonia',num:'072/063',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152831288',price:35000},
-  {id:'dustox',v:2,name:'Dustox',year:2025,set:'Mega Dream ex',num:'195/193',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:9,label:'Mint',cat:'Pokémon',cert:'6152831116',price:35000},
-  {id:'kleavor',name:'Kleavor',year:2022,set:'Battle Region',num:'071/067',variant:'Character Rare - Holo',lang:'Japonés',grader:'CGC',grade:8,label:'NM/Mint',cat:'Pokémon',cert:'6152832067',price:35000},
-  {id:'stufful',name:'Stufful',year:2025,set:'Mega Symphonia',num:'075/063',variant:'Art Rare - Holo',lang:'Japonés',grader:'CGC',grade:8,label:'NM/Mint',cat:'Pokémon',cert:'6152833175',price:35000},
-  {id:'sylveon',name:'Sylveon',year:2025,set:'Gem Pack Vol. 2',num:'09 05/15',variant:'Stars Holo',lang:'Chino simplificado',grader:'CGC',grade:7.5,label:'Near Mint+',cat:'Pokémon',cert:'6152826187',price:35000}
 ];
-const FAN = ['siakam', 'lycanroc', 'cetitan'];
+const FAN = ['greedent', 'pikachu-30th', 'clodsire'];
 const CAT_ORDER = ['Pokémon', 'Yu-Gi-Oh!', 'Anime', 'Sports'];
 const LOTS = [{min: 10, unit: 28500}, {min: 5, unit: 30000}];
 
